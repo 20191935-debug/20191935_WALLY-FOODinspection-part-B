@@ -1,46 +1,19 @@
-# OS-specific files
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints & caches
+.ipynb_checkpoints/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Python cache and compiled files
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# Virtual environments
-venv/
-env/
-.venv/
-.env/
-
-# Data files (ignore raw or large datasets, keep processed if needed)
-data/raw/
-*.csv
-*.tsv
-*.xls
-*.xlsx
-*.parquet
-*.h5
-*.db
-
-# Logs
-*.log
-
-# Figures and outputs (optional: ignore intermediate plots, keep final)
-figures/temp/
-*.png
-*.jpg
-*.jpeg
-
-# Reports (ignore auto-generated, keep final markdown)
-reports/temp/
-*.pdf
-*.docx
-
-# IDE/editor settings
+# VS Code directory settings (optional, keeps workspace clean)
 .vscode/
-.idea/
