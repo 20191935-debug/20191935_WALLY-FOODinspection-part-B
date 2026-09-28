@@ -1,0 +1,20 @@
+# Byte-compiled / Python execution caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints & caches
+.ipynb_checkpoints/
+
+# System / OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code directory settings
+.vscode/
